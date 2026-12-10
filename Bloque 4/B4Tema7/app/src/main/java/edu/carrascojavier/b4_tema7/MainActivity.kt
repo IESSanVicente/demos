@@ -16,7 +16,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             PantallaCamara(
-                libroId = "1",
+                libroId = "/works/OL45804W",
                 onFotoCapturada = {
                     lifecycleScope.launch {
                         val uri = AlmacenPortadas.copiarDesdeUri(this@MainActivity, it, "1")?.path
